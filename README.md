@@ -94,7 +94,7 @@ Vista de inicio en escritorio, capturada durante la ejecución de la demostraci�
 
 ![Captura de inicio del proyecto](screenshots/inicio.webp)
 
-Las capturas de móvil y de los flujos de gestión quedan pendientes.
+
 
 ## Estado y próximos pasos
 
